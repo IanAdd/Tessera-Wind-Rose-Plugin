@@ -1,0 +1,50 @@
+# Marine Wind Rose for a Guiton 4" display.
+# It needs entities from your Home Assistant 
+# that come from your NMEA2000 Nav System
+#
+# yaml-language-server: $schema=https://schemastore.org
+id: wind_rose
+version: 0.1.0
+api: "0.15"
+icon: compass
+maintainer: local
+license: MIT
+stage: beta
+topics: [weather, travel]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 16
+
+tiles:
+  - id: marine_wind_rose
+    name: tile_name
+    icon: compass
+    sizes: { min: 2x2, max: 4x4 }
+    memory: 8192
+    example: tile_example
+    options:
+      - id: wind_dir
+        kind: entity
+        domains: [sensor]
+        label: wind_dir
+        hint: wind_dir_hint
+      - id: wind_speed
+        kind: entity
+        domains: [sensor]
+        label: wind_speed
+        hint: wind_speed_hint
+      - id: heading
+        kind: entity
+        domains: [sensor]
+        label: heading
+        hint: heading_hint
+      - id: history_min
+        kind: number
+        min: 15
+        max: 120
+        step: 15
+        unit: min
+        default: 60
+        label: history_min
+        hint: history_min_hint

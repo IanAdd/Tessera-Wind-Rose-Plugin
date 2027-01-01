@@ -1,0 +1,22 @@
+{
+  "app": {
+    "name": "Marine Wind Rose",
+    "summary": "16-direction heading-up wind rose for boats.",
+    "description": "Displays a 16-sector wind rose rotated to your boat's compass heading so the bow is always at the top.",
+    "tile_name": "Marine Wind Rose",
+    "tile_example": "16-sector wind rose rotated to boat heading",
+    "wind_dir": "Wind Direction Sensor",
+    "wind_dir_hint": "True or apparent wind direction in degrees (0-360)",
+    "wind_speed": "Wind Speed Sensor",
+    "wind_speed_hint": "Wind speed in knots",
+    "heading": "Boat Heading Sensor",
+    "heading_hint": "Compass heading in degrees so bow is always up",
+    "history_min": "History Duration",
+    "history_min_hint": "Rolling window for wind rose petals (default 60 min)"
+  },
+  "screen": {
+    "no_sensors": "Select wind & heading sensors",
+    "calm": "CALM"
+  }
+}
+
